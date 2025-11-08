@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0411\u0435\u0442\\Desktop\\\u0418\u0421\u041F\u041E\\4 \u043A\u0443\u0440\u0441 \u0418\u0421\u041F\u041E \u042D\u043D\u0433\u0435\u043B\u044C\u0441\u0430 \u002B \u041F\u0440\u0438\u043C\u0430\\\u0423\u041F 02.01\\\u041C\u043E\u0438 \u0440\u0430\u0431\u043E\u0442\u044B\\\u041B\u04204\\ChistayaPlaneta\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2621E7F8-C068-4535-93EE-ACB3257E6980}|ChistayaPlaneta.Tests\\ChistayaPlaneta.Tests.csproj|c:\\users\\\u0431\u0435\u0442\\desktop\\\u0438\u0441\u043F\u043E\\4 \u043A\u0443\u0440\u0441 \u0438\u0441\u043F\u043E \u044D\u043D\u0433\u0435\u043B\u044C\u0441\u0430 \u002B \u043F\u0440\u0438\u043C\u0430\\\u0443\u043F 02.01\\\u043C\u043E\u0438 \u0440\u0430\u0431\u043E\u0442\u044B\\\u043B\u04404\\chistayaplaneta\\chistayaplaneta.tests\\repositoryexceptiontests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2621E7F8-C068-4535-93EE-ACB3257E6980}|ChistayaPlaneta.Tests\\ChistayaPlaneta.Tests.csproj|solutionrelative:chistayaplaneta.tests\\repositoryexceptiontests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2621E7F8-C068-4535-93EE-ACB3257E6980}|ChistayaPlaneta.Tests\\ChistayaPlaneta.Tests.csproj|C:\\Users\\\u0411\u0435\u0442\\Desktop\\\u0418\u0421\u041F\u041E\\4 \u043A\u0443\u0440\u0441 \u0418\u0421\u041F\u041E \u042D\u043D\u0433\u0435\u043B\u044C\u0441\u0430 \u002B \u041F\u0440\u0438\u043C\u0430\\\u0423\u041F 02.01\\\u041C\u043E\u0438 \u0440\u0430\u0431\u043E\u0442\u044B\\\u041B\u04204\\ChistayaPlaneta\\chistayaplaneta.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2621E7F8-C068-4535-93EE-ACB3257E6980}|ChistayaPlaneta.Tests\\ChistayaPlaneta.Tests.csproj|solutionrelative:chistayaplaneta.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2621E7F8-C068-4535-93EE-ACB3257E6980}|ChistayaPlaneta.Tests\\ChistayaPlaneta.Tests.csproj|C:\\Users\\\u0411\u0435\u0442\\Desktop\\\u0418\u0421\u041F\u041E\\4 \u043A\u0443\u0440\u0441 \u0418\u0421\u041F\u041E \u042D\u043D\u0433\u0435\u043B\u044C\u0441\u0430 \u002B \u041F\u0440\u0438\u043C\u0430\\\u0423\u041F 02.01\\\u041C\u043E\u0438 \u0440\u0430\u0431\u043E\u0442\u044B\\\u041B\u04204\\ChistayaPlaneta\\chistayaplaneta.tests\\repositorydatatests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2621E7F8-C068-4535-93EE-ACB3257E6980}|ChistayaPlaneta.Tests\\ChistayaPlaneta.Tests.csproj|solutionrelative:chistayaplaneta.tests\\repositorydatatests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2621E7F8-C068-4535-93EE-ACB3257E6980}|ChistayaPlaneta.Tests\\ChistayaPlaneta.Tests.csproj|C:\\Users\\\u0411\u0435\u0442\\Desktop\\\u0418\u0421\u041F\u041E\\4 \u043A\u0443\u0440\u0441 \u0418\u0421\u041F\u041E \u042D\u043D\u0433\u0435\u043B\u044C\u0441\u0430 \u002B \u041F\u0440\u0438\u043C\u0430\\\u0423\u041F 02.01\\\u041C\u043E\u0438 \u0440\u0430\u0431\u043E\u0442\u044B\\\u041B\u04204\\ChistayaPlaneta\\chistayaplaneta.tests\\modelcreationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2621E7F8-C068-4535-93EE-ACB3257E6980}|ChistayaPlaneta.Tests\\ChistayaPlaneta.Tests.csproj|solutionrelative:chistayaplaneta.tests\\modelcreationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 193,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\\u0411\u0435\u0442\\Desktop\\\u0418\u0421\u041F\u041E\\4 \u043A\u0443\u0440\u0441 \u0418\u0421\u041F\u041E \u042D\u043D\u0433\u0435\u043B\u044C\u0441\u0430 \u002B \u041F\u0440\u0438\u043C\u0430\\\u0423\u041F 02.01\\\u041C\u043E\u0438 \u0440\u0430\u0431\u043E\u0442\u044B\\\u041B\u04204\\ChistayaPlaneta\\ChistayaPlaneta.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "ChistayaPlaneta.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\\u0411\u0435\u0442\\Desktop\\\u0418\u0421\u041F\u041E\\4 \u043A\u0443\u0440\u0441 \u0418\u0421\u041F\u041E \u042D\u043D\u0433\u0435\u043B\u044C\u0441\u0430 \u002B \u041F\u0440\u0438\u043C\u0430\\\u0423\u041F 02.01\\\u041C\u043E\u0438 \u0440\u0430\u0431\u043E\u0442\u044B\\\u041B\u04204\\ChistayaPlaneta\\ChistayaPlaneta.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "ChistayaPlaneta.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T07:58:41.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RepositoryExceptionTests.cs",
+              "DocumentMoniker": "C:\\Users\\\u0411\u0435\u0442\\Desktop\\\u0418\u0421\u041F\u041E\\4 \u043A\u0443\u0440\u0441 \u0418\u0421\u041F\u041E \u042D\u043D\u0433\u0435\u043B\u044C\u0441\u0430 \u002B \u041F\u0440\u0438\u043C\u0430\\\u0423\u041F 02.01\\\u041C\u043E\u0438 \u0440\u0430\u0431\u043E\u0442\u044B\\\u041B\u04204\\ChistayaPlaneta\\ChistayaPlaneta.Tests\\RepositoryExceptionTests.cs",
+              "RelativeDocumentMoniker": "ChistayaPlaneta.Tests\\RepositoryExceptionTests.cs",
+              "ToolTip": "C:\\Users\\\u0411\u0435\u0442\\Desktop\\\u0418\u0421\u041F\u041E\\4 \u043A\u0443\u0440\u0441 \u0418\u0421\u041F\u041E \u042D\u043D\u0433\u0435\u043B\u044C\u0441\u0430 \u002B \u041F\u0440\u0438\u043C\u0430\\\u0423\u041F 02.01\\\u041C\u043E\u0438 \u0440\u0430\u0431\u043E\u0442\u044B\\\u041B\u04204\\ChistayaPlaneta\\ChistayaPlaneta.Tests\\RepositoryExceptionTests.cs",
+              "RelativeToolTip": "ChistayaPlaneta.Tests\\RepositoryExceptionTests.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwCMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T07:58:36.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RepositoryDataTests.cs",
+              "DocumentMoniker": "C:\\Users\\\u0411\u0435\u0442\\Desktop\\\u0418\u0421\u041F\u041E\\4 \u043A\u0443\u0440\u0441 \u0418\u0421\u041F\u041E \u042D\u043D\u0433\u0435\u043B\u044C\u0441\u0430 \u002B \u041F\u0440\u0438\u043C\u0430\\\u0423\u041F 02.01\\\u041C\u043E\u0438 \u0440\u0430\u0431\u043E\u0442\u044B\\\u041B\u04204\\ChistayaPlaneta\\ChistayaPlaneta.Tests\\RepositoryDataTests.cs",
+              "RelativeDocumentMoniker": "ChistayaPlaneta.Tests\\RepositoryDataTests.cs",
+              "ToolTip": "C:\\Users\\\u0411\u0435\u0442\\Desktop\\\u0418\u0421\u041F\u041E\\4 \u043A\u0443\u0440\u0441 \u0418\u0421\u041F\u041E \u042D\u043D\u0433\u0435\u043B\u044C\u0441\u0430 \u002B \u041F\u0440\u0438\u043C\u0430\\\u0423\u041F 02.01\\\u041C\u043E\u0438 \u0440\u0430\u0431\u043E\u0442\u044B\\\u041B\u04204\\ChistayaPlaneta\\ChistayaPlaneta.Tests\\RepositoryDataTests.cs",
+              "RelativeToolTip": "ChistayaPlaneta.Tests\\RepositoryDataTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T07:58:33.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ModelCreationTests.cs",
+              "DocumentMoniker": "C:\\Users\\\u0411\u0435\u0442\\Desktop\\\u0418\u0421\u041F\u041E\\4 \u043A\u0443\u0440\u0441 \u0418\u0421\u041F\u041E \u042D\u043D\u0433\u0435\u043B\u044C\u0441\u0430 \u002B \u041F\u0440\u0438\u043C\u0430\\\u0423\u041F 02.01\\\u041C\u043E\u0438 \u0440\u0430\u0431\u043E\u0442\u044B\\\u041B\u04204\\ChistayaPlaneta\\ChistayaPlaneta.Tests\\ModelCreationTests.cs",
+              "RelativeDocumentMoniker": "ChistayaPlaneta.Tests\\ModelCreationTests.cs",
+              "ToolTip": "C:\\Users\\\u0411\u0435\u0442\\Desktop\\\u0418\u0421\u041F\u041E\\4 \u043A\u0443\u0440\u0441 \u0418\u0421\u041F\u041E \u042D\u043D\u0433\u0435\u043B\u044C\u0441\u0430 \u002B \u041F\u0440\u0438\u043C\u0430\\\u0423\u041F 02.01\\\u041C\u043E\u0438 \u0440\u0430\u0431\u043E\u0442\u044B\\\u041B\u04204\\ChistayaPlaneta\\ChistayaPlaneta.Tests\\ModelCreationTests.cs",
+              "RelativeToolTip": "ChistayaPlaneta.Tests\\ModelCreationTests.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T07:58:30.331Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

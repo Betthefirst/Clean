@@ -1,0 +1,136 @@
+-- Таблица должностей
+CREATE TABLE СправочникДолжностей (
+    КодДолжности INT IDENTITY(1,1) PRIMARY KEY,
+    НазваниеДолжности NVARCHAR(100) NOT NULL UNIQUE
+);
+
+-- Таблица поставщиков
+CREATE TABLE КонтрагентыПоставщики (
+    КодПоставщика INT IDENTITY(1,1) PRIMARY KEY,
+    ТипПоставщика NVARCHAR(50) NOT NULL,
+    Наименование NVARCHAR(255) NOT NULL,
+    ИНН NVARCHAR(12) NOT NULL UNIQUE
+);
+
+-- Таблица партнеров
+CREATE TABLE БизнесПартнеры (
+    КодПартнера INT IDENTITY(1,1) PRIMARY KEY,
+    ТипПартнера NVARCHAR(50) NOT NULL,
+    ЮридическоеНаименование NVARCHAR(255) NOT NULL,
+    ЮридическийАдрес NVARCHAR(500) NOT NULL,
+    ИНН NVARCHAR(12) NOT NULL UNIQUE,
+    ФИОРуководителя NVARCHAR(255) NOT NULL,
+    Телефон NVARCHAR(20) NULL,
+    ЭлектроннаяПочта NVARCHAR(255) NULL,
+    ПутьКЛоготипу NVARCHAR(500) NULL,
+    ТекущийРейтинг DECIMAL(3,2) DEFAULT 5.0
+);
+
+-- Таблица пунктов выдачи партнеров
+CREATE TABLE ТочкиПартнеров (
+    КодТочки INT IDENTITY(1,1) PRIMARY KEY,
+    КодПартнера INT NOT NULL FOREIGN KEY REFERENCES БизнесПартнеры(КодПартнера) ON DELETE CASCADE,
+    АдресПункта NVARCHAR(500) NOT NULL
+);
+
+-- Таблица сотрудников
+CREATE TABLE ШтатСотрудников (
+    КодСотрудника INT IDENTITY(1,1) PRIMARY KEY,
+    ФИО NVARCHAR(255) NOT NULL,
+    ДатаРождения DATE NOT NULL,
+    ПаспортныеДанные NVARCHAR(255) NOT NULL UNIQUE,
+    БанковскиеРеквизиты NVARCHAR(255) NOT NULL,
+    КодДолжности INT NOT NULL FOREIGN KEY REFERENCES СправочникДолжностей(КодДолжности),
+    СостояниеЗдоровья NVARCHAR(MAX) NULL
+);
+
+-- Таблица услуг
+CREATE TABLE КаталогУслуг (
+    КодУслуги INT IDENTITY(1,1) PRIMARY KEY,
+    КодУслугиВСистеме NVARCHAR(50) NOT NULL UNIQUE,
+    ТипУслуги NVARCHAR(50) NOT NULL,
+    НаименованиеУслуги NVARCHAR(255) NOT NULL,
+    Описание NVARCHAR(MAX) NULL,
+    ПутьКИзображению NVARCHAR(500) NULL,
+    МинСтоимостьДляПартнера DECIMAL(10,2) NOT NULL,
+    НормаВремениМинуты INT NOT NULL,
+    Себестоимость DECIMAL(10,2) NULL,
+    НомерЦеха INT NOT NULL,
+    ТребуетсяСотрудников INT NOT NULL
+);
+
+-- Таблица заказов
+CREATE TABLE ПроизводственныеЗаказы (
+    КодЗаказа INT IDENTITY(1,1) PRIMARY KEY,
+    КодПартнера INT NOT NULL FOREIGN KEY REFERENCES БизнесПартнеры(КодПартнера),
+    КодМенеджера INT NULL FOREIGN KEY REFERENCES ШтатСотрудников(КодСотрудника),
+    ДатаСоздания DATETIME2 NOT NULL DEFAULT GETDATE(),
+    СуммаПредоплаты DECIMAL(10,2) NULL,
+    ДатаПредоплаты DATETIME2 NULL,
+    ОбщаяСумма DECIMAL(10,2) NOT NULL,
+    СтатусЗаказа NVARCHAR(50) NOT NULL DEFAULT 'Создан',
+    ДатаВыполнения DATETIME2 NULL,
+    ДатаПолучения DATETIME2 NULL
+);
+
+-- Связующая таблица Услуги в Заказе
+CREATE TABLE СоставЗаказа (
+    КодЗаказа INT NOT NULL FOREIGN KEY REFERENCES ПроизводственныеЗаказы(КодЗаказа) ON DELETE CASCADE,
+    КодУслуги INT NOT NULL FOREIGN KEY REFERENCES КаталогУслуг(КодУслуги),
+    Количество INT NOT NULL DEFAULT 1,
+    СогласованнаяЦена DECIMAL(10,2) NOT NULL,
+    СогласованнаяДата DATE NOT NULL,
+    PRIMARY KEY (КодЗаказа, КодУслуги)
+);
+
+-- Таблица материалов
+CREATE TABLE СкладМатериалов (
+    КодМатериала INT IDENTITY(1,1) PRIMARY KEY,
+    ТипМатериала NVARCHAR(50) NOT NULL,
+    НаименованиеМатериала NVARCHAR(255) NOT NULL,
+    КодПоставщика INT NOT NULL FOREIGN KEY REFERENCES КонтрагентыПоставщики(КодПоставщика),
+    КоличествоВУпаковке DECIMAL(10,3) NOT NULL,
+    ЕдиницаИзмерения NVARCHAR(20) NOT NULL,
+    Описание NVARCHAR(MAX) NULL,
+    ПутьКИзображению NVARCHAR(500) NULL,
+    Себестоимость DECIMAL(10,2) NOT NULL,
+    ТекущийОстаток DECIMAL(10,3) NOT NULL DEFAULT 0,
+    МинимальныйЗапас DECIMAL(10,3) NOT NULL DEFAULT 0
+);
+
+-- Связующая таблица Материалы для Услуг
+CREATE TABLE НормыРасхода (
+    КодУслуги INT NOT NULL FOREIGN KEY REFERENCES КаталогУслуг(КодУслуги) ON DELETE CASCADE,
+    КодМатериала INT NOT NULL FOREIGN KEY REFERENCES СкладМатериалов(КодМатериала),
+    НормаРасхода DECIMAL(10,3) NOT NULL,
+    PRIMARY KEY (КодУслуги, КодМатериала)
+);
+
+-- Таблица истории рейтингов партнеров
+CREATE TABLE ИсторияРейтингов (
+    КодЗаписи INT IDENTITY(1,1) PRIMARY KEY,
+    КодПартнера INT NOT NULL FOREIGN KEY REFERENCES БизнесПартнеры(КодПартнера) ON DELETE CASCADE,
+    ЗначениеРейтинга DECIMAL(3,2) NOT NULL,
+    ДатаИзменения DATETIME2 NOT NULL DEFAULT GETDATE(),
+    КодСотрудника INT NULL FOREIGN KEY REFERENCES ШтатСотрудников(КодСотрудника),
+    ПричинаИзменения NVARCHAR(MAX) NULL
+);
+
+-- Таблица операций на складе
+CREATE TABLE ДвижениеМатериалов (
+    КодОперации BIGINT IDENTITY(1,1) PRIMARY KEY,
+    КодМатериала INT NOT NULL FOREIGN KEY REFERENCES СкладМатериалов(КодМатериала),
+    ТипОперации NVARCHAR(50) NOT NULL,
+    Количество DECIMAL(10,3) NOT NULL,
+    СвязанныйЗаказ INT NULL FOREIGN KEY REFERENCES ПроизводственныеЗаказы(КодЗаказа),
+    ДатаОперации DATETIME2 NOT NULL DEFAULT GETDATE(),
+    КодИсполнителя INT NULL FOREIGN KEY REFERENCES ШтатСотрудников(КодСотрудника)
+);
+
+-- Создание индексов для улучшения производительности
+CREATE INDEX IX_ПроизводственныеЗаказы_КодПартнера ON ПроизводственныеЗаказы(КодПартнера);
+CREATE INDEX IX_ПроизводственныеЗаказы_СтатусЗаказа ON ПроизводственныеЗаказы(СтатусЗаказа);
+CREATE INDEX IX_СоставЗаказа_КодУслуги ON СоставЗаказа(КодУслуги);
+CREATE INDEX IX_ДвижениеМатериалов_КодМатериала ON ДвижениеМатериалов(КодМатериала);
+CREATE INDEX IX_ДвижениеМатериалов_ДатаОперации ON ДвижениеМатериалов(ДатаОперации);
+CREATE INDEX IX_ИсторияРейтингов_КодПартнера ON ИсторияРейтингов(КодПартнера);
